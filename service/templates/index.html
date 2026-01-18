@@ -1,0 +1,35 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>
+        {% block title %}
+        
+    {% endblock title %}
+    </title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+        
+</head>
+<body>
+
+    <nav class='w-full bg-gray-800  flex justify-between p-3 text-white'>
+        <div>
+            <h1 class='text-lg'>NYS KENYA</h1>
+        </div>
+        <div>
+            <div class='flex gap-5 '>
+                <a href="{% url 'home' %}" class='hover:text-blue-400'>home</a>
+                <a href="{% url 'contact' %}"class='hover:text-blue-400'>contact</a>
+                <a href="{% url 'about' %}"class='hover:text-blue-400'>about</a>
+            </div>
+        </div>
+    </nav>
+
+
+{% block content %}
+        
+{% endblock content %}
+</body>
+</html>

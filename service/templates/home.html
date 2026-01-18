@@ -1,0 +1,24 @@
+{% extends 'index.html' %}
+
+{% block title %}
+    home
+{% endblock title %}
+
+{% block content %}
+    <main class='bg-gray-700 h-[92vh] w-full flex justify-center items-center text-white'>
+        <div class='w-[30%]'>
+            <div>
+                <h1 class='text-5xl text-center  py-3'>Designing Tomorrow's Hardware</h1>
+                <h1 class='text-center py-3'>Join us build the future</h2>
+            </div>
+            <div class='flex justify-center gap-5'>
+                <button class='border px-2 rounded border-gray-800 hover:border-blue-400 hover:border-2'>contact</button>
+                <a href="{% url 'register' %}"><button class='border px-2 rounded border-gray-800 hover:border-blue-400 hover:border-2 '>Register</button></a>
+            </div>
+       </div>
+    </main>
+
+    
+{% endblock content %}
+    
+    
